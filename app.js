@@ -72,7 +72,7 @@ function setupTeamCarousels(){
       countLabel.setAttribute('aria-live',announce?'polite':'off');
     };
     const stop=()=>{if(timer){clearInterval(timer);timer=null;}};
-    const start=()=>{stop();if(!paused&&!hovered&&!focused&&!document.hidden)timer=setInterval(()=>{first=(first+1)%slides.length;update(false);},3500);};
+    const start=()=>{stop();if(!paused&&!hovered&&!focused&&!document.hidden)timer=setInterval(()=>{first=(first+1)%slides.length;update(false);},5000);};
     const advance=step=>{first=(first+step+slides.length)%slides.length;update(true);start();};
     const onPrev=()=>advance(-1),onNext=()=>advance(1),onToggle=()=>{paused=!paused;update(false);start();};
     const onEnter=()=>{hovered=true;stop();},onLeave=()=>{hovered=false;start();};

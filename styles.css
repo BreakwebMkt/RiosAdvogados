@@ -530,3 +530,4 @@ main>.intro-hero::after,main>.principles-ribbon::after{display:none}
 .practice-group--property .area-card-image:hover img{animation-duration:1.2s!important}
 .practice-group--property .area-card-image img{animation:none!important;transition:transform .65s cubic-bezier(.2,.65,.3,1);will-change:auto}
 .practice-group--property .area-card-image:hover img{animation:none!important;transform:scale(1.04);filter:none}
+@media(min-width:901px){.team-carousel .team-carousel-prev{left:0;right:auto;transform:translateY(-50%)}.team-carousel .team-carousel-next{right:0;transform:translateY(-50%)}}
